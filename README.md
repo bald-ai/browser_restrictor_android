@@ -1,5 +1,11 @@
 # Friction: Internet Restrictor for Android
 
+**Why I’m building this**
+
+Sometimes I open my browser before I’ve even decided what I’m looking for. I built Friction to give me a moment to choose. I can set a small allowance ahead of time and earn more time by moving.
+
+This is a work in progress, part of a set of ADHD-friendly tools I’m building from my own experience.
+
 > **Status: working prototype**, used daily on my own phone.
 
 **In short**
